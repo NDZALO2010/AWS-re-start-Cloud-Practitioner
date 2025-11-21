@@ -1,0 +1,26 @@
+Compute Lab: Launching an EC2 Instance
+
+Objective
+
+- Understand the process of launching and connecting to an EC2 instance  via SSH
+
+Steps Taken
+
+1. Accessed the AWS Console
+
+2. Initiated an EC2 instance running Ubuntu
+
+3. Created a key pair
+
+4. Connected to the instance through SSH using the Terminal
+
+Challenges
+
+* Initially overlooked opening port 22 in the security group
+
+* Resolved by modifying the inbound rules
+
+
+Takeaways
+
+* Security groups function as firewalls. Ensure necessary ports are accessible

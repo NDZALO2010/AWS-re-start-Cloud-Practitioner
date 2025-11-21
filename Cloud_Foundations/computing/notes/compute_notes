@@ -1,0 +1,17 @@
+Compute - refers to the computational resources that enable your applications to execute. In cloud environments, it typically encompasses virtual machines, containers, and serverless functions.
+
+Illustrative Instances:
+
+- EC2: Provides virtual servers.
+- Lambda: Offers serverless computing capabilities.
+- ECS/Fargate: Manages containerized applications.
+
+Fundamental Ideas:
+
+- Scaling: Differentiated into vertical (increasing instance size) and horizontal (adding more instances).
+- AMIs: Amazon Machine Images for instance configurations.
+- Load Balancers: Distribute traffic across resources.
+
+Personal Insight:
+
+I've come to realize that compute involves more than merely executing code; it entails selecting appropriate resources to optimize performance, expenses, and upkeep.
